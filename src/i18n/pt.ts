@@ -170,24 +170,27 @@ export const pt = {
         name: 'AuditAnalyzer',
         kind: 'Plataforma web · Auditoria',
         summary:
-          'Plataforma de ferramentas de auditoria contábil para o TOTVS Protheus que roda inteira no navegador. Reúne a análise do log de auditoria CFGR700 e a integridade da extração da CT2, e gera papéis de trabalho em Excel para auditoria interna e SOX.',
+          'Plataforma de análises contábeis do TOTVS Protheus que roda inteira no navegador. Quatro ferramentas (log de auditoria CFGR700, integridade da CT2, conciliador da folha e plano de contas) leem as extrações do sistema e geram papéis de trabalho em Excel para auditoria interna e SOX.',
         highlights: [
-          'Log de auditoria (CFGR700): exclusões, alterações, postagens e documentos desbalanceados, por período e por origem manual ou automática',
-          'Integridade da CT2: débito e crédito por documento, lote e dia em cada tipo de saldo e moeda, com testes de balanceamento, consistência e estrutura',
-          'Papel de trabalho amarrado por fórmulas: mudar a tolerância ou o período na planilha recalcula os testes e os status',
-          'Lê arquivos de até cerca de 1 milhão de linhas em fluxo, num Web Worker, sem travar a interface',
-          'Nenhum dado sai da máquina: sem servidor nem chamadas de rede, com SHA-256 dos arquivos e verificações que bloqueiam a exportação',
-          'Interface de console pronta para receber novas ferramentas, como conciliações, com testes sintéticos e ponta a ponta no CI',
+          'Log de auditoria (CFGR700): exclusões, alterações, postagens e documentos desbalanceados, por período e por origem, com segregação de funções e justificativas',
+          'Integridade da CT2: débito e crédito por documento, lote e dia, testes de consistência, conferência contra o plano de contas e Achados com o motivo de cada ocorrência; lê .xlsx ou o XML do Protheus',
+          'Conciliador (prévia): confronta a folha de pagamento (GPER040) com o razão (CTBR400), conta a conta, e explica cada diferença; lê TXT, XML ou PDF',
+          'Plano de contas: valida as tabelas CT1 e CVD (hierarquia e vínculo com o plano referencial da ECD) e gera a planilha com a hierarquia agrupada por nível',
+          'Papéis de trabalho amarrados por fórmulas, em português ou inglês; arquivos de até cerca de 1 milhão de linhas lidos em fluxo, num Web Worker',
+          'Nenhum dado sai da máquina: sem servidor nem chamadas de rede, com SHA-256 dos arquivos, verificações que bloqueiam a exportação e testes sintéticos e ponta a ponta no CI',
         ],
         shots: {
-          '01-painel-ct2':
-            'Painel da integridade da CT2 com os indicadores-chave, os totais por tipo de saldo e moeda e o quadro de testes',
-          '02-ferramentas': 'Tela inicial com as ferramentas da plataforma, o que cada uma lê e a situação',
-          '03-reconciliacao': 'Reconciliação com o veredito de integridade, as verificações e o quadro de testes',
-          '04-tabelas': 'Tabela de documentos da CT2 no tema escuro, com segmento, busca e as colunas de teste',
-          '05-painel-cfgr700':
-            'Painel do log de auditoria com período, data de corte e as categorias por origem manual ou automática',
-          '06-exportacao': 'Exportação do papel de trabalho amarrado por fórmulas, em português ou inglês',
+          '01-inicio':
+            'Tela inicial com as quatro ferramentas em cartões: log de auditoria, integridade da CT2, conciliador e plano de contas',
+          '02-ct2-visao-geral':
+            'Visão geral da integridade da CT2 com os indicadores, o resultado dos testes por gravidade e a intervenção manual',
+          '03-ct2-documento':
+            'Análise da CT2 no tema escuro, com a lista de ocorrências e o documento aberto no painel lateral',
+          '04-conciliador':
+            'Conciliador: contas do perfil com o esperado pela folha, o saldo contábil, a diferença e a situação sugerida',
+          '05-plano-de-contas':
+            'Visão geral do plano de contas com os indicadores, as contas por nível e a natureza SPED',
+          '06-exportacao': 'Exportação do papel de trabalho da CT2, amarrado por fórmulas, em português ou inglês',
         },
       },
     },

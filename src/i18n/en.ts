@@ -171,24 +171,27 @@ export const en: Dict = {
         name: 'AuditAnalyzer',
         kind: 'Web platform · Audit',
         summary:
-          'A platform of accounting audit tools for TOTVS Protheus that runs entirely in the browser. It brings together the CFGR700 audit log analysis and the integrity of the CT2 journal extraction, and produces Excel workpapers for internal audit and SOX.',
+          'An accounting analysis platform for TOTVS Protheus that runs entirely in the browser. Four tools (CFGR700 audit log, CT2 integrity, payroll reconciler and chart of accounts) read the system extractions and produce Excel workpapers for internal audit and SOX.',
         highlights: [
-          'Audit log (CFGR700): deleted, changed and posted entries and unbalanced documents, by period and by manual or automatic origin',
-          'CT2 integrity: debits and credits per document, batch and day within each balance type and currency, with balancing, consistency and structure tests',
-          'Workpaper tied out by formulas: changing the tolerance or the period in the spreadsheet recalculates the tests and their status',
-          'Streams files of up to about 1 million rows in a Web Worker, keeping the interface responsive',
-          'No data leaves the machine: no server and no network calls, with SHA-256 of the files and checks that block the export',
-          'A console interface ready for new tools, such as reconciliations, with synthetic and end-to-end tests in CI',
+          'Audit log (CFGR700): deleted, changed and posted entries and unbalanced documents, by period and by origin, with segregation of duties and justifications',
+          'CT2 integrity: debits and credits per document, batch and day, consistency tests, checks against the chart of accounts and Findings with the reason for each occurrence; reads .xlsx or the Protheus XML',
+          'Reconciler (preview): matches the payroll (GPER040) against the general ledger (CTBR400), account by account, and explains each difference; reads TXT, XML or PDF',
+          'Chart of accounts: validates the CT1 and CVD tables (hierarchy and link to the ECD reference chart) and produces the spreadsheet with the hierarchy grouped by level',
+          'Workpapers tied out by formulas, in Portuguese or English; files of up to about 1 million rows streamed in a Web Worker',
+          'No data leaves the machine: no server and no network calls, with SHA-256 of the files, checks that block the export and synthetic and end-to-end tests in CI',
         ],
         shots: {
-          '01-painel-ct2':
-            'CT2 integrity dashboard with the key figures, totals by balance type and currency and the board of tests',
-          '02-ferramentas': 'Start screen with the platform tools, what each one reads and its status',
-          '03-reconciliacao': 'Reconciliation with the integrity verdict, the checks and the board of tests',
-          '04-tabelas': 'CT2 documents table in the dark theme, with segment, search and the test columns',
-          '05-painel-cfgr700':
-            'Audit log dashboard with the period, the cut-off date and the categories by manual or automatic origin',
-          '06-exportacao': 'Export of the workpaper tied out by formulas, in Portuguese or English',
+          '01-inicio':
+            'Start screen with the four tools as cards: audit log, CT2 integrity, reconciler and chart of accounts',
+          '02-ct2-visao-geral':
+            'CT2 integrity overview with the key figures, the test results by severity and the manual intervention',
+          '03-ct2-documento':
+            'CT2 analysis in the dark theme, with the list of occurrences and the document open in the side panel',
+          '04-conciliador':
+            'Reconciler: profile accounts with the amount expected from the payroll, the ledger balance, the difference and the suggested status',
+          '05-plano-de-contas':
+            'Chart of accounts overview with the key figures, the accounts by level and the SPED nature',
+          '06-exportacao': 'Export of the CT2 workpaper tied out by formulas, in Portuguese or English',
         },
       },
     },
