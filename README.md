@@ -77,25 +77,24 @@ src/
    ```ts
    {
      id: 'meuprojeto',
-     index: '05',
+     index: '04',
      stack: ['TypeScript', 'React'],
      links: [{ kind: 'live', href: 'https://…' }, { kind: 'code', href: 'https://github.com/…' }],
-     visual: 'browser', // 'phone-carousel' | 'phone-fan' | 'browser' | 'illustration'
+     visual: 'browser', // 'phone-carousel' | 'phone-fan' | 'browser'
      shots: shots('meuprojeto', [['01-inicio', 'browser']]), // 'phone' | 'browser' | 'landscape'
    },
    ```
 
    Os tipos de link são `live` (Ver site), `play` (Jogar), `code` (Código) e `download` (Baixar APK, com o tamanho
-   em `size`). Use `status: 'in-development'` para mostrar o selo “Em desenvolvimento” e `fictionalData: true` quando
-   as capturas usarem dados fictícios.
+   em `size`). Use `fictionalData: true` quando as capturas usarem dados fictícios.
 
    O APK do DevFinance fica numa release deste repositório, com o arquivo `devfinance.apk`. O link usa
    `releases/latest/download/devfinance.apk`, então uma versão nova só precisa de uma release nova com o arquivo de
    mesmo nome; o site não muda.
 
 5. **Posição na grade.** Em `src/sections/Projects/ProjectGrid.tsx`, inclua um `<ProjectCard>` com o layout desejado:
-   `featured` (largura total, destaque), `stacked` (visual em cima, texto embaixo) ou `wide` (lado a lado). As colunas
-   seguem a grade de 12 (`lg:col-span-7` + `lg:col-span-5`, por exemplo).
+   `featured` (largura total, destaque) ou `stacked` (visual em cima, texto embaixo). As colunas seguem a grade de 12
+   (`lg:col-span-6` + `lg:col-span-6`, por exemplo).
 6. Rode `npm run dev` para conferir e `npm run build` antes de publicar.
 
 ## Currículo e foto

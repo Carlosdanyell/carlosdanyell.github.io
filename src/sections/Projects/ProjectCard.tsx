@@ -7,11 +7,11 @@ import { useTilt } from '@/hooks/useTilt'
 import { useI18n } from '@/i18n/context'
 import { PhoneCarousel } from './PhoneCarousel'
 import { ProjectLinkButton } from './ProjectLinkButton'
-import { BrowserVisual, PhoneFan, ReconciliationIllustration } from './visuals'
+import { BrowserVisual, PhoneFan } from './visuals'
 
 interface Props {
   project: Project
-  layout: 'featured' | 'stacked' | 'wide'
+  layout: 'featured' | 'stacked'
   onOpen: (project: Project, trigger: HTMLElement) => void
 }
 
@@ -44,14 +44,12 @@ export function ProjectCard({ project, layout, onOpen }: Props) {
             >
               {project.visual === 'phone-fan' ? (
                 <PhoneFan shots={project.shots} alts={text.shots} />
-              ) : project.visual === 'browser' ? (
+              ) : (
                 <BrowserVisual
                   shots={project.shots}
                   alts={text.shots}
                   url={new URL(project.links[0].href).host + new URL(project.links[0].href).pathname}
                 />
-              ) : (
-                <ReconciliationIllustration label={t.projects.items.conciliacao.illustrationAlt} />
               )}
               <span className="preview-open" aria-hidden="true">
                 <ArrowUpRight size={19} />
@@ -67,12 +65,6 @@ export function ProjectCard({ project, layout, onOpen }: Props) {
         </div>
         <h3 id={titleId}>{text.name}</h3>
         <p className="project-summary">{text.summary}</p>
-        {project.status === 'in-development' ? (
-          <p className="project-status">
-            <span className="status-dot" aria-hidden="true" />
-            {t.projects.inDevelopment}
-          </p>
-        ) : null}
         {layout === 'featured' ? (
           <ul className="project-highlights">
             {text.highlights.slice(0, 4).map((h) => (

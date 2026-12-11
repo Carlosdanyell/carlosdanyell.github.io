@@ -125,7 +125,6 @@ export const pt = {
     screens: 'Telas',
     pauseScreens: 'Pausar a troca de telas',
     playScreens: 'Retomar a troca de telas',
-    inDevelopment: 'Em desenvolvimento',
     fictional: 'Capturas com dados fictícios.',
     items: {
       devfinance: {
@@ -190,19 +189,6 @@ export const pt = {
             'Painel do log de auditoria com período, data de corte e as categorias por origem manual ou automática',
           '06-exportacao': 'Exportação do papel de trabalho amarrado por fórmulas, em português ou inglês',
         },
-      },
-      conciliacao: {
-        name: 'Ferramenta de conciliação contábil',
-        kind: 'Aplicação web local',
-        summary:
-          'Aplicação web local para cruzamento entre razão contábil e relatórios do ERP, sem envio de dados externos.',
-        highlights: [
-          'Cruza os lançamentos do razão com os relatórios do ERP',
-          'Roda no navegador, na própria máquina: nenhum dado é enviado para fora',
-          'Pode entrar como uma das ferramentas da plataforma AuditAnalyzer',
-        ],
-        illustrationAlt: 'Ilustração abstrata de duas colunas de registros sendo cruzadas e conciliadas',
-        shots: {},
       },
     },
   },

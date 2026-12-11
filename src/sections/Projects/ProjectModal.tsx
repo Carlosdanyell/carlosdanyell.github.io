@@ -10,7 +10,6 @@ import { usePrefersReducedMotion } from '@/hooks/useMediaQuery'
 import { useI18n } from '@/i18n/context'
 import { lockScroll } from '@/lib/scroll'
 import { ProjectLinkButton } from './ProjectLinkButton'
-import { ReconciliationIllustration } from './visuals'
 
 interface Props {
   project: Project
@@ -93,25 +92,13 @@ export default function ProjectModal({ project, onClose }: Props) {
                 <div className="overflow-y-auto overscroll-contain" data-lenis-prevent>
                   <div className="grid gap-8 p-5 sm:p-7 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-10">
                     <div className="min-w-0">
-                      {project.shots.length ? (
-                        <Gallery shots={project.shots} alts={text.shots} />
-                      ) : (
-                        <div className="flex aspect-[16/10] items-center justify-center rounded-2xl border border-border bg-surface-2 p-6">
-                          <ReconciliationIllustration label={t.projects.items.conciliacao.illustrationAlt} />
-                        </div>
-                      )}
+                      {project.shots.length ? <Gallery shots={project.shots} alts={text.shots} /> : null}
                     </div>
 
                     <div className="min-w-0">
                       <h2 id={titleId} className="text-3xl leading-tight font-semibold tracking-[-0.02em] sm:text-4xl">
                         {text.name}
                       </h2>
-                      {project.status === 'in-development' ? (
-                        <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border-strong px-2.5 py-1 font-mono text-[0.68rem] tracking-wide text-muted">
-                          <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
-                          {t.projects.inDevelopment}
-                        </p>
-                      ) : null}
                       <p className="mt-4 leading-relaxed text-muted">{text.summary}</p>
 
                       <h3 className="label-mono mt-8">{t.projects.highlights}</h3>

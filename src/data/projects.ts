@@ -32,10 +32,9 @@ export interface Project {
   id: ProjectId
   index: string
   stack: string[]
-  status?: 'in-development'
   links: ProjectLink[]
   /** Como o card apresenta o projeto. */
-  visual: 'phone-carousel' | 'phone-fan' | 'browser' | 'illustration'
+  visual: 'phone-carousel' | 'phone-fan' | 'browser'
   shots: Shot[]
   /** Aviso de que as capturas usam dados fictícios. */
   fictionalData?: boolean
@@ -113,15 +112,6 @@ export const projects: Project[] = [
       ['04-contato', 'browser'],
       ['05-mobile', 'phone'],
     ]),
-  },
-  {
-    id: 'conciliacao',
-    index: '04',
-    stack: ['HTML', 'JavaScript'],
-    status: 'in-development',
-    links: [],
-    visual: 'illustration',
-    shots: [],
   },
 ]
 

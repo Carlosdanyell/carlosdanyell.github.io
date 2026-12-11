@@ -126,7 +126,6 @@ export const en: Dict = {
     screens: 'Screens',
     pauseScreens: 'Pause screen rotation',
     playScreens: 'Resume screen rotation',
-    inDevelopment: 'In development',
     fictional: 'Screenshots use fictional data.',
     items: {
       devfinance: {
@@ -191,19 +190,6 @@ export const en: Dict = {
             'Audit log dashboard with the period, the cut-off date and the categories by manual or automatic origin',
           '06-exportacao': 'Export of the workpaper tied out by formulas, in Portuguese or English',
         },
-      },
-      conciliacao: {
-        name: 'Account reconciliation tool',
-        kind: 'Local web application',
-        summary:
-          'A local web application that matches the general ledger against ERP reports, without sending any data outside the machine.',
-        highlights: [
-          'Matches general ledger entries against ERP reports',
-          'Runs in the browser on your own machine: no data is sent anywhere',
-          'May join the AuditAnalyzer platform as one of its tools',
-        ],
-        illustrationAlt: 'Abstract illustration of two columns of records being matched and reconciled',
-        shots: {},
       },
     },
   },
