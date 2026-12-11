@@ -4,8 +4,11 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 
-// Currículos publicados por idioma (copiados de assets-origem/ pelo `npm run images`).
-const RESUME_FILES = { pt: 'public/curriculo-carlos-danyell.pdf', en: 'public/resume-carlos-danyell.pdf' }
+// Currículos publicados por idioma e tema (copiados de assets-origem/ pelo `npm run images`).
+const RESUME_FILES = {
+  pt: { light: 'public/curriculo-carlos-danyell.pdf', dark: 'public/curriculo-carlos-danyell-escuro.pdf' },
+  en: { light: 'public/resume-carlos-danyell.pdf', dark: 'public/resume-carlos-danyell-dark.pdf' },
+}
 
 // Pré-carrega as fontes usadas acima da dobra. Os nomes só existem depois do
 // bundle (têm hash), por isso a injeção acontece no transformIndexHtml.
@@ -37,8 +40,11 @@ export default defineConfig({
     },
   },
   define: {
-    // O botão "Baixar currículo" usa o PDF do idioma ativo e só aparece se algum existir em public/.
-    __RESUMES__: JSON.stringify({ pt: existsSync(RESUME_FILES.pt), en: existsSync(RESUME_FILES.en) }),
+    // O botão "Baixar currículo" usa o PDF do idioma e do tema ativos e só aparece se algum existir em public/.
+    __RESUMES__: JSON.stringify({
+      pt: { light: existsSync(RESUME_FILES.pt.light), dark: existsSync(RESUME_FILES.pt.dark) },
+      en: { light: existsSync(RESUME_FILES.en.light), dark: existsSync(RESUME_FILES.en.dark) },
+    }),
   },
   build: {
     target: 'es2022',

@@ -100,12 +100,23 @@ src/
 
 ## Currículo e foto
 
-- **Currículo:** salve os PDFs em `assets-origem/` e rode `npm run images`:
-  - português: `curriculo-carlos-danyell.pdf` → publicado como `/curriculo-carlos-danyell.pdf`
-  - inglês: `curriculo-carlos-danyell Ingles.pdf` (ou `curriculo-carlos-danyell-en.pdf`) → `/resume-carlos-danyell.pdf`
+- **Currículo:** há uma versão por idioma e tema. Salve os PDFs em `assets-origem/` e rode `npm run images`:
 
-  O botão “Baixar currículo” baixa o PDF do idioma ativo e aparece sozinho no próximo build (ou ao reiniciar o
-  `npm run dev`). Os dois arquivos estão bloqueados para buscadores no `public/robots.txt`, porque trazem telefone.
+  | Versão            | Nome em `assets-origem/`                                               | Publicado como                         |
+  | ----------------- | ---------------------------------------------------------------------- | -------------------------------------- |
+  | Português, claro  | `curriculo-carlos-danyell.pdf`                                         | `/curriculo-carlos-danyell.pdf`        |
+  | Inglês, claro     | `resume-carlos-danyell.pdf` (ou `curriculo-carlos-danyell Ingles.pdf`) | `/resume-carlos-danyell.pdf`           |
+  | Português, escuro | `curriculo-carlos-danyell-escuro.pdf`                                  | `/curriculo-carlos-danyell-escuro.pdf` |
+  | Inglês, escuro    | `resume-carlos-danyell-dark.pdf`                                       | `/resume-carlos-danyell-dark.pdf`      |
+
+  O botão “Baixar currículo” baixa o PDF do idioma e do tema ativos. O HTML pré-renderizado (e a página sem
+  JavaScript) aponta para a versão clara; depois da hidratação e a cada troca de tema, o link passa a seguir o tema
+  atual. Se a versão do tema não existir, vale a do outro tema no mesmo idioma e, depois, a do outro idioma; sem
+  nenhum PDF, o botão não aparece. Os arquivos entram no próximo build (ou ao reiniciar o `npm run dev`) e estão
+  bloqueados para buscadores no `public/robots.txt`, porque trazem telefone.
+
+  Sem pastas de imagens em `assets-origem/` (só os PDFs), o `npm run images` copia os currículos e não mexe em
+  `public/images` nem no manifesto.
 
 - **Foto:** salve como `assets-origem/perfil/foto.jpg` (retrato, proporção 4:5) e rode `npm run images`. Ela substitui o
   monograma na seção Sobre.

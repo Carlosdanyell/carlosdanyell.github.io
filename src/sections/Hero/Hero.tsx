@@ -2,17 +2,36 @@ import { WordReveal } from '@/components/motion/WordReveal'
 import { ButtonLink } from '@/components/ui/Button'
 import { ArrowDown, ArrowUpRight, Download, LinkedIn, Mail } from '@/components/ui/icons'
 import { profile } from '@/data/profile'
-import { useI18n } from '@/i18n/context'
+import { useTheme } from '@/hooks/useTheme'
+import { useI18n, type Lang } from '@/i18n/context'
 import { scrollToSection } from '@/lib/scroll'
+import type { Theme } from '@/lib/theme'
 import { SECTION_IDS } from '@/sections/ids'
 import { HeroBackground } from './HeroBackground'
 
 // Atraso das entradas do hero, no ritmo de --motion-scale (tokens.css).
 const delay = (s: number) => ({ animationDelay: `calc(${s}s * var(--motion-scale, 1))` })
 
+// Currículo do idioma e do tema ativos. Se esse PDF não existir, vale o mesmo idioma no outro
+// tema e, depois, o outro idioma. Sem nenhum PDF em public/, o botão não aparece.
+function pickResume(lang: Lang, theme: Theme): { lang: Lang; href: string } | null {
+  const otherLang: Lang = lang === 'pt' ? 'en' : 'pt'
+  const otherTheme: Theme = theme === 'dark' ? 'light' : 'dark'
+  const order: [Lang, Theme][] = [
+    [lang, theme],
+    [lang, otherTheme],
+    [otherLang, theme],
+    [otherLang, otherTheme],
+  ]
+  const found = order.find(([l, th]) => __RESUMES__[l][th])
+  return found ? { lang: found[0], href: profile.resume[found[0]][found[1]] } : null
+}
+
 export function Hero() {
   const { t, lang } = useI18n()
-  const resumeLang = __RESUMES__[lang] ? lang : __RESUMES__.pt ? 'pt' : __RESUMES__.en ? 'en' : null
+  // No HTML pré-renderizado o tema é o claro; depois da hidratação (e a cada troca) vale o atual.
+  const { theme } = useTheme()
+  const resume = pickResume(lang, theme)
   return (
     <section id="top" aria-labelledby="hero-title" className="hero-section">
       <HeroBackground />
@@ -61,13 +80,13 @@ export function Hero() {
               {t.hero.ctaProjects}
               <ArrowUpRight size={18} />
             </ButtonLink>
-            {resumeLang ? (
+            {resume ? (
               <ButtonLink
                 variant="ghost"
-                href={profile.resume[resumeLang]}
+                href={resume.href}
                 download
                 type="application/pdf"
-                hrefLang={resumeLang === 'pt' ? 'pt-BR' : 'en'}
+                hrefLang={resume.lang === 'pt' ? 'pt-BR' : 'en'}
               >
                 <Download size={17} />
                 {t.hero.ctaResume}

@@ -43,7 +43,7 @@ export const pt = {
         ['Registro', 'CRC-PR 084091/O-8'],
         ['Atuação', 'Assistente de contabilidade'],
         ['Objetivo', 'Auditoria e controles internos'],
-        ['Estudo', 'Pós em Auditoria e Perícia Contábil'],
+        ['Formação', 'Pós em Auditoria e Perícia Contábil'],
         ['Base', 'Cornélio Procópio – PR'],
       ],
     },
@@ -53,7 +53,7 @@ export const pt = {
     title: 'Rigor contábil, com base técnica para construir as próprias ferramentas.',
     paragraphs: [
       'Sou contador registrado no CRC-PR e trabalho como assistente de contabilidade em uma indústria de grande porte com controladoria norte-americana. No dia a dia, cuido de conciliações contábeis, do apoio ao fechamento mensal e da preparação de evidências para testes de controles internos (SOX).',
-      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Hoje curso pós-graduação em Auditoria e Perícia Contábil, com o objetivo de atuar em auditoria e controles internos.',
+      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Sou pós-graduado em Auditoria e Perícia Contábil, com o objetivo de atuar em auditoria e controles internos.',
       'Em paralelo, desenvolvo aplicações web e mobile. Essa base técnica me permite enxergar como os dados contábeis são gerados e transformados, e construir ferramentas que tornam conferências mais rápidas e rastreáveis.',
     ],
     stats: {

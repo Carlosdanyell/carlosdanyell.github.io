@@ -5,7 +5,7 @@ type DegreeId = keyof Dict['education']['degrees']
 type CertId = keyof Dict['education']['certs']
 
 export const degrees: { id: DegreeId; start: YearMonth; end: YearMonth; inProgress?: boolean }[] = [
-  { id: 'pos', start: [2025, 11], end: [2026, 10], inProgress: true },
+  { id: 'pos', start: [2025, 11], end: [2026, 12] },
   { id: 'bach', start: [2021, 1], end: [2025, 3] },
 ]
 

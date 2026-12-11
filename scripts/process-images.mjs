@@ -3,8 +3,10 @@
 //
 // Estrutura esperada:
 //   assets-origem/<pasta>/<nome>.(png|jpg|jpeg|webp)   → public/images/<pasta>/<nome>-<largura>.webp
-//   assets-origem/curriculo-carlos-danyell.pdf          → public/curriculo-carlos-danyell.pdf (PT)
-//   assets-origem/curriculo-carlos-danyell Ingles.pdf   → public/resume-carlos-danyell.pdf (EN)
+//   assets-origem/curriculo-carlos-danyell.pdf          → public/curriculo-carlos-danyell.pdf (PT, claro)
+//   assets-origem/curriculo-carlos-danyell Ingles.pdf   → public/resume-carlos-danyell.pdf (EN, claro)
+//   assets-origem/curriculo-carlos-danyell-escuro.pdf   → public/curriculo-carlos-danyell-escuro.pdf (PT, escuro)
+//   assets-origem/resume-carlos-danyell-dark.pdf        → public/resume-carlos-danyell-dark.pdf (EN, escuro)
 //
 // Uso: npm run images
 
@@ -25,16 +27,24 @@ if (!existsSync(SRC)) {
   process.exit(1)
 }
 
-await rm(OUT, { recursive: true, force: true })
+const folders = []
+for (const dir of await readdir(SRC, { withFileTypes: true })) {
+  if (!dir.isDirectory()) continue
+  const files = (await readdir(path.join(SRC, dir.name))).filter((f) => EXT.test(f)).sort()
+  if (files.length) folders.push({ name: dir.name, files })
+}
+
+// Sem nenhuma pasta de imagens (por exemplo, só os PDFs dos currículos), public/images e o
+// manifesto ficam como estão: apagar tudo aqui deixaria o site sem as capturas.
+const processImages = folders.length > 0
+if (processImages) await rm(OUT, { recursive: true, force: true })
+else console.log(`• Nenhuma pasta de imagens em ${SRC}/: public/images e o manifesto não mudam.`)
 const manifest = {}
 
-const folders = (await readdir(SRC, { withFileTypes: true })).filter((d) => d.isDirectory())
 for (const folder of folders) {
-  const files = (await readdir(path.join(SRC, folder.name))).filter((f) => EXT.test(f)).sort()
-  if (!files.length) continue
   await mkdir(path.join(OUT, folder.name), { recursive: true })
 
-  for (const file of files) {
+  for (const file of folder.files) {
     const input = path.join(SRC, folder.name, file)
     const base = file.replace(EXT, '')
     const { width, height } = await sharp(input).metadata()
@@ -68,24 +78,33 @@ for (const folder of folders) {
   }
 }
 
-await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + '\n')
-console.log(`\nManifesto: ${MANIFEST} (${Object.keys(manifest).length} imagens)`)
+if (processImages) {
+  await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + '\n')
+  console.log(`\nManifesto: ${MANIFEST} (${Object.keys(manifest).length} imagens)`)
+}
 
-// Currículos: o primeiro nome de origem encontrado é publicado com um nome sem espaços.
+// Currículos por idioma e tema: o primeiro nome de origem encontrado é publicado com um nome sem
+// espaços. Os claros mantêm os endereços antigos; os escuros ganham o sufixo do idioma.
 const RESUMES = [
-  { lang: 'PT', from: ['curriculo-carlos-danyell.pdf'], to: 'curriculo-carlos-danyell.pdf' },
+  { label: 'PT claro', from: ['curriculo-carlos-danyell.pdf'], to: 'curriculo-carlos-danyell.pdf' },
   {
-    lang: 'EN',
-    from: ['curriculo-carlos-danyell-en.pdf', 'curriculo-carlos-danyell Ingles.pdf'],
+    label: 'EN claro',
+    from: ['resume-carlos-danyell.pdf', 'curriculo-carlos-danyell-en.pdf', 'curriculo-carlos-danyell Ingles.pdf'],
     to: 'resume-carlos-danyell.pdf',
+  },
+  { label: 'PT escuro', from: ['curriculo-carlos-danyell-escuro.pdf'], to: 'curriculo-carlos-danyell-escuro.pdf' },
+  {
+    label: 'EN escuro',
+    from: ['resume-carlos-danyell-dark.pdf', 'curriculo-carlos-danyell-en-escuro.pdf'],
+    to: 'resume-carlos-danyell-dark.pdf',
   },
 ]
 for (const resume of RESUMES) {
   const source = resume.from.map((name) => path.join(SRC, name)).find((file) => existsSync(file))
   if (source) {
     await copyFile(source, path.join('public', resume.to))
-    console.log(`✓ Currículo ${resume.lang} copiado para public/${resume.to}`)
+    console.log(`✓ Currículo ${resume.label} copiado para public/${resume.to}`)
   } else {
-    console.log(`• Currículo ${resume.lang} não encontrado em ${SRC}/ (${resume.from.join(' ou ')}).`)
+    console.log(`• Currículo ${resume.label} não encontrado em ${SRC}/ (${resume.from.join(' ou ')}).`)
   }
 }

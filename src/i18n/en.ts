@@ -43,7 +43,7 @@ export const en: Dict = {
         ['License', 'CRC-PR 084091/O-8'],
         ['Role', 'Accounting assistant'],
         ['Goal', 'Audit and internal controls'],
-        ['Studying', 'Postgraduate in Auditing and Forensic Accounting'],
+        ['Education', 'Postgraduate in Auditing and Forensic Accounting'],
         ['Based in', 'Cornélio Procópio, Brazil'],
       ],
     },
@@ -53,7 +53,7 @@ export const en: Dict = {
     title: 'Accounting rigor, with the technical background to build my own tools.',
     paragraphs: [
       'I am a certified accountant (CRC-PR) working as an accounting assistant at a large manufacturer with a U.S. controllership. My day-to-day work covers account reconciliations, support for the monthly close and preparing evidence for internal control testing (SOX).',
-      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I am now pursuing a postgraduate degree in Auditing and Forensic Accounting, aiming to work in audit and internal controls.',
+      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I hold a postgraduate degree in Auditing and Forensic Accounting, aiming to work in audit and internal controls.',
       'Alongside accounting, I build web and mobile applications. That technical background helps me understand how accounting data is produced and transformed, and lets me build tools that make reviews faster and easier to trace.',
     ],
     stats: {

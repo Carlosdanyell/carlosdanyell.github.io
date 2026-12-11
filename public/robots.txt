@@ -3,5 +3,7 @@ Allow: /
 # Os currículos têm telefone de contato: ficam fora dos resultados de busca.
 Disallow: /curriculo-carlos-danyell.pdf
 Disallow: /resume-carlos-danyell.pdf
+Disallow: /curriculo-carlos-danyell-escuro.pdf
+Disallow: /resume-carlos-danyell-dark.pdf
 
 Sitemap: https://carlosdanyell.github.io/sitemap.xml
