@@ -4,42 +4,42 @@
     "height": 900,
     "src": "/images/auditanalyzer/01-inicio-960.webp",
     "srcset": "/images/auditanalyzer/01-inicio-480.webp 480w, /images/auditanalyzer/01-inicio-960.webp 960w, /images/auditanalyzer/01-inicio-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACQAQCdASoQAAoAA4BaJZwAAudP2eAA/th6fzdEkgvREli5AAA="
+    "placeholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoQAAoAA4BaJZwCdAEO+COAAP6cLkIcf4ukaX8guVciAAAA"
   },
   "auditanalyzer/02-ct2-visao-geral": {
     "width": 1440,
     "height": 900,
     "src": "/images/auditanalyzer/02-ct2-visao-geral-960.webp",
     "srcset": "/images/auditanalyzer/02-ct2-visao-geral-480.webp 480w, /images/auditanalyzer/02-ct2-visao-geral-960.webp 960w, /images/auditanalyzer/02-ct2-visao-geral-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAQCdASoQAAoAA4BaJZwAAudVMugAAP7im9LQj01lpvQAAAA="
+    "placeholder": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAACQAQCdASoQAAoAA4BaJZwAAudVCYAA/uKb0tCPTWWm9AAA"
   },
   "auditanalyzer/03-ct2-documento": {
     "width": 1440,
     "height": 900,
     "src": "/images/auditanalyzer/03-ct2-documento-960.webp",
     "srcset": "/images/auditanalyzer/03-ct2-documento-480.webp 480w, /images/auditanalyzer/03-ct2-documento-960.webp 960w, /images/auditanalyzer/03-ct2-documento-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAABwAQCdASoQAAoAA4BaJZQCdAFAAAD+8fUUmCRLdwz0Ivi4AAA="
+    "placeholder": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABwAQCdASoQAAoAA4BaJZQCdAFAAAD+8a9KNFMAs9h24AAA"
   },
   "auditanalyzer/04-conciliador": {
     "width": 1440,
     "height": 900,
     "src": "/images/auditanalyzer/04-conciliador-960.webp",
     "srcset": "/images/auditanalyzer/04-conciliador-480.webp 480w, /images/auditanalyzer/04-conciliador-960.webp 960w, /images/auditanalyzer/04-conciliador-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACQAQCdASoQAAoAA4BaJZwAAudFtmAA/uKb0tCPTXjl/0KAAAA="
+    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAQCdASoQAAoAA4BaJZwC7AEO9p5AAP7im9LQj0145ORQAAA="
   },
   "auditanalyzer/05-plano-de-contas": {
     "width": 1440,
     "height": 900,
     "src": "/images/auditanalyzer/05-plano-de-contas-960.webp",
     "srcset": "/images/auditanalyzer/05-plano-de-contas-480.webp 480w, /images/auditanalyzer/05-plano-de-contas-960.webp 960w, /images/auditanalyzer/05-plano-de-contas-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoQAAoAA4BaJZwC7AEO9qIgAP7im9LQj8GaIvaVKwAAAA=="
+    "placeholder": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAADwAQCdASoQAAoAA4BaJZQC7AEPAjRs3AAA/uKb0tCPwF7ZFusAAA=="
   },
   "auditanalyzer/06-exportacao": {
     "width": 1440,
     "height": 900,
     "src": "/images/auditanalyzer/06-exportacao-960.webp",
     "srcset": "/images/auditanalyzer/06-exportacao-480.webp 480w, /images/auditanalyzer/06-exportacao-960.webp 960w, /images/auditanalyzer/06-exportacao-1440.webp 1440w",
-    "placeholder": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAADQAQCdASoQAAoAA4BaJZwC7AEPAKL9gAD+2HqAAkMM/v5MpgAAAA=="
+    "placeholder": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAADQAQCdASoQAAoAA4BaJZwCdAEPAKLYAAD+2HqAAkMM/vYNUAA="
   },
   "devcount/01-inicio": {
     "width": 2880,

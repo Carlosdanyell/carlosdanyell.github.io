@@ -179,7 +179,7 @@ export const pt = {
         highlights: [
           'Log de auditoria (CFGR700): exclusões, alterações, postagens e documentos desbalanceados, por período e por origem, com segregação de funções e justificativas',
           'Integridade da CT2: débito e crédito por documento, lote e dia, testes de consistência, conferência contra o plano de contas e Achados com o motivo de cada ocorrência; lê .xlsx ou o XML do Protheus',
-          'Conciliador (prévia): confronta a folha de pagamento (GPER040) com o razão (CTBR400), conta a conta, e explica cada diferença; lê TXT, XML ou PDF',
+          'Conciliador: confronta a folha de pagamento (GPER040) com o razão (CTBR400), conta a conta, e explica cada diferença; lê TXT, XML ou PDF',
           'Plano de contas: valida as tabelas CT1 e CVD (hierarquia e vínculo com o plano referencial da ECD) e gera a planilha com a hierarquia agrupada por nível',
           'Papéis de trabalho amarrados por fórmulas, em português ou inglês; arquivos de até cerca de 1 milhão de linhas lidos em fluxo, num Web Worker',
           'Nenhum dado sai da máquina: sem servidor nem chamadas de rede, com SHA-256 dos arquivos, verificações que bloqueiam a exportação e testes sintéticos e ponta a ponta no CI',

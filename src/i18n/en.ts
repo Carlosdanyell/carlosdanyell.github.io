@@ -179,7 +179,7 @@ export const en: Dict = {
         highlights: [
           'Audit log (CFGR700): deleted, changed and posted entries and unbalanced documents, by period and by origin, with segregation of duties and justifications',
           'CT2 integrity: debits and credits per document, batch and day, consistency tests, checks against the chart of accounts and Findings with the reason for each occurrence; reads .xlsx or the Protheus XML',
-          'Reconciler (preview): matches the payroll (GPER040) against the general ledger (CTBR400), account by account, and explains each difference; reads TXT, XML or PDF',
+          'Reconciler: matches the payroll (GPER040) against the general ledger (CTBR400), account by account, and explains each difference; reads TXT, XML or PDF',
           'Chart of accounts: validates the CT1 and CVD tables (hierarchy and link to the ECD reference chart) and produces the spreadsheet with the hierarchy grouped by level',
           'Workpapers tied out by formulas, in Portuguese or English; files of up to about 1 million rows streamed in a Web Worker',
           'No data leaves the machine: no server and no network calls, with SHA-256 of the files, checks that block the export and synthetic and end-to-end tests in CI',
