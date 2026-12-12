@@ -43,7 +43,7 @@ export const pt = {
         ['Registro', 'CRC-PR 084091/O-8'],
         ['Atuação', 'Assistente de contabilidade'],
         ['Objetivo', 'Auditoria e controles internos'],
-        ['Formação', 'Pós em Auditoria e Perícia Contábil'],
+        ['Formação', 'Pós em Contabilidade, Perícia e Auditoria'],
         ['Base', 'Cornélio Procópio – PR'],
       ],
     },
@@ -52,8 +52,8 @@ export const pt = {
   about: {
     title: 'Rigor contábil, com base técnica para construir as próprias ferramentas.',
     paragraphs: [
-      'Sou contador registrado no CRC-PR e trabalho como assistente de contabilidade em uma indústria de grande porte com controladoria norte-americana. No dia a dia, cuido de conciliações contábeis, do apoio ao fechamento mensal e da preparação de evidências para testes de controles internos (SOX).',
-      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Sou pós-graduado em Auditoria e Perícia Contábil, com o objetivo de atuar em auditoria e controles internos.',
+      'Sou contador registrado no CRC-PR e trabalho como assistente de contabilidade em uma indústria de grande porte com controladoria norte-americana. No dia a dia, cuido de conciliações contábeis, do fechamento mensal, das obrigações acessórias federais e da preparação de evidências para testes de controles internos (SOX).',
+      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Sou pós-graduado em Contabilidade, Perícia e Auditoria, com o objetivo de atuar em auditoria e controles internos.',
       'Em paralelo, desenvolvo aplicações web e mobile. Essa base técnica me permite enxergar como os dados contábeis são gerados e transformados, e construir ferramentas que tornam conferências mais rápidas e rastreáveis.',
     ],
     stats: {
@@ -75,9 +75,9 @@ export const pt = {
           {
             title: 'Assistente de Contabilidade',
             bullets: [
-              'Conciliações contábeis de folha de pagamento, revenue cut-off, tributos federais e contas a receber (PECLD)',
-              'Preparação de evidências para testes de controles internos (SOX / Key Report Testing)',
-              'Apoio ao fechamento contábil mensal, com lançamentos, reclassificações e documentação de suporte',
+              'Conciliações contábeis de folha de pagamento e provisões, revenue cut-off, tributos federais e contas a receber (PECLD)',
+              'Atendimento à auditoria externa e à controladora (SOX / Key Report Testing)',
+              'Fechamento contábil mensal, reclassificações e relatórios gerenciais',
             ],
           },
         ],
@@ -88,6 +88,11 @@ export const pt = {
         roles: [
           { title: 'Assistente de Contabilidade', bullets: [] },
           { title: 'Auxiliar de Contabilidade', bullets: [] },
+        ],
+        /** Atividades dos dois cargos, como no currículo. */
+        bullets: [
+          'Conciliações, fechamento, relatórios gerenciais e obrigações acessórias (ECD e ECF)',
+          'Controle de arrendamentos mercantis (IFRS 16), despesas antecipadas e instrumentos financeiros (empréstimos e swap)',
         ],
       },
       prefeitura: {
@@ -207,6 +212,7 @@ export const pt = {
           'Demonstrações contábeis',
           'IFRS',
           'Controles internos (SOX)',
+          'Obrigações acessórias (ECD, ECF, DCTFWeb, MIT e PER/DCOMP)',
         ],
       },
       tools: {
@@ -235,7 +241,7 @@ export const pt = {
     languagesTitle: 'Idiomas',
     inProgress: 'Em andamento',
     degrees: {
-      pos: { name: 'Pós-graduação em Auditoria e Perícia Contábil', school: 'Anhanguera', note: '' },
+      pos: { name: 'Pós-graduação em Contabilidade, Perícia e Auditoria', school: 'Anhanguera', note: '' },
       bach: {
         name: 'Bacharelado em Ciências Contábeis',
         school: 'UENP',
@@ -245,7 +251,6 @@ export const pt = {
     certs: {
       crc: { name: 'Registro profissional', org: 'CRC-PR', detail: '084091/O-8' },
       anbima: { name: 'Gestão de Riscos e Performance', org: 'ANBIMA', detail: '' },
-      enap: { name: 'Contabilidade – Gestão do Patrimônio Público', org: 'ENAP', detail: '21 h' },
       alura: { name: 'Formação Front-End', org: 'Alura', detail: '85 h' },
     },
     languages: [

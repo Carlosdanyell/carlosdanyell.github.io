@@ -6,10 +6,13 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/carlosdanyell',
   github: 'https://github.com/carlosdanyell',
   siteUrl: 'https://carlosdanyell.github.io',
-  /** Currículo por idioma e tema do site. O claro é o padrão (também no HTML pré-renderizado). */
+  /**
+   * Currículo por idioma e tema do site. O claro é o padrão (também no HTML pré-renderizado).
+   * O `?v=` muda a cada versão nova dos PDFs, para o navegador não servir o arquivo antigo do cache.
+   */
   resume: {
-    pt: { light: '/curriculo-carlos-danyell.pdf', dark: '/curriculo-carlos-danyell-escuro.pdf' },
-    en: { light: '/resume-carlos-danyell.pdf', dark: '/resume-carlos-danyell-dark.pdf' },
+    pt: { light: '/curriculo-carlos-danyell.pdf?v=2026-12', dark: '/curriculo-carlos-danyell-escuro.pdf?v=2026-12' },
+    en: { light: '/resume-carlos-danyell.pdf?v=2026-12', dark: '/resume-carlos-danyell-dark.pdf?v=2026-12' },
   },
   /** Início na área contábil e pública (estágio na prefeitura). */
   careerStart: [2021, 10] as const,

@@ -93,6 +93,17 @@ function JobItem({ job }: { job: Job }) {
             )
           })}
         </ul>
+        {/* Atividades da empresa como um todo (todos os cargos), separadas dos cargos pelo mesmo fio. */}
+        {'bullets' in text ? (
+          <ul className="timeline-role mt-5 space-y-3">
+            {text.bullets.map((b) => (
+              <li key={b} className="relative pl-4 text-[0.925rem] leading-relaxed text-muted">
+                <span aria-hidden="true" className="absolute top-[0.7em] left-0 h-px w-2 bg-primary" />
+                {b}
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </Reveal>
     </li>
   )

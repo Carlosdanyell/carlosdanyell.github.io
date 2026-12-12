@@ -43,7 +43,7 @@ export const en: Dict = {
         ['License', 'CRC-PR 084091/O-8'],
         ['Role', 'Accounting assistant'],
         ['Goal', 'Audit and internal controls'],
-        ['Education', 'Postgraduate in Auditing and Forensic Accounting'],
+        ['Education', 'Postgraduate in Accounting, Forensic Accounting and Auditing'],
         ['Based in', 'Cornélio Procópio, Brazil'],
       ],
     },
@@ -52,8 +52,8 @@ export const en: Dict = {
   about: {
     title: 'Accounting rigor, with the technical background to build my own tools.',
     paragraphs: [
-      'I am a certified accountant (CRC-PR) working as an accounting assistant at a large manufacturer with a U.S. controllership. My day-to-day work covers account reconciliations, support for the monthly close and preparing evidence for internal control testing (SOX).',
-      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I hold a postgraduate degree in Auditing and Forensic Accounting, aiming to work in audit and internal controls.',
+      'I am a certified accountant (CRC-PR) working as an accounting assistant at a large manufacturer with a U.S. controllership. My day-to-day work covers account reconciliations, the month-end close, federal tax compliance filings and preparing evidence for internal control testing (SOX).',
+      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I hold a postgraduate specialization in Accounting, Forensic Accounting and Auditing, aiming to work in audit and internal controls.',
       'Alongside accounting, I build web and mobile applications. That technical background helps me understand how accounting data is produced and transformed, and lets me build tools that make reviews faster and easier to trace.',
     ],
     stats: {
@@ -75,9 +75,9 @@ export const en: Dict = {
           {
             title: 'Accounting Assistant',
             bullets: [
-              'Account reconciliations for payroll, revenue cut-off, federal taxes and accounts receivable (expected credit loss allowance)',
-              'Preparation of evidence for internal control testing (SOX / Key Report Testing)',
-              'Support for the monthly close, with journal entries, reclassifications and supporting documentation',
+              'Account reconciliations for payroll and related accruals, revenue cut-off, federal taxes and accounts receivable (allowance for doubtful accounts)',
+              'Support for external audit and parent company requests (SOX / Key Report Testing)',
+              'Monthly close, reclassifications and management reports',
             ],
           },
         ],
@@ -88,6 +88,10 @@ export const en: Dict = {
         roles: [
           { title: 'Accounting Assistant', bullets: [] },
           { title: 'Accounting Clerk', bullets: [] },
+        ],
+        bullets: [
+          'Reconciliations, month-end close, management reports and ECD/ECF filings',
+          'Lease accounting (IFRS 16), prepaid expenses and financial instruments (loans and swaps)',
         ],
       },
       prefeitura: {
@@ -208,6 +212,7 @@ export const en: Dict = {
           'Financial statements',
           'IFRS',
           'Internal controls (SOX)',
+          'Tax compliance filings (ECD, ECF, DCTFWeb, MIT and PER/DCOMP)',
         ],
       },
       tools: {
@@ -236,7 +241,11 @@ export const en: Dict = {
     languagesTitle: 'Languages',
     inProgress: 'In progress',
     degrees: {
-      pos: { name: 'Postgraduate degree in Auditing and Forensic Accounting', school: 'Anhanguera', note: '' },
+      pos: {
+        name: 'Postgraduate specialization in Accounting, Forensic Accounting and Auditing',
+        school: 'Anhanguera',
+        note: '',
+      },
       bach: {
         name: 'Bachelor’s degree in Accounting',
         school: 'UENP',
@@ -246,7 +255,6 @@ export const en: Dict = {
     certs: {
       crc: { name: 'Professional license', org: 'CRC-PR', detail: '084091/O-8' },
       anbima: { name: 'Risk and Performance Management', org: 'ANBIMA', detail: '' },
-      enap: { name: 'Accounting – Public Asset Management', org: 'ENAP', detail: '21 h' },
       alura: { name: 'Front-End Development Track', org: 'Alura', detail: '85 h' },
     },
     languages: [
