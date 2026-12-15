@@ -42,9 +42,9 @@ export const en: Dict = {
       rows: [
         ['License', 'CRC-PR 084091/O-8'],
         ['Role', 'Accounting assistant'],
-        ['Goal', 'Audit and internal controls'],
+        ['Goal', 'Accounting, audit and internal controls'],
         ['Education', 'Postgraduate in Accounting, Forensic Accounting and Auditing'],
-        ['Based in', 'Cornélio Procópio, Brazil'],
+        ['Based in', 'Cornélio Procópio, Brazil · open to relocation'],
       ],
     },
     scroll: 'Scroll to the About section',
@@ -53,7 +53,7 @@ export const en: Dict = {
     title: 'Accounting rigor, with the technical background to build my own tools.',
     paragraphs: [
       'I am a certified accountant (CRC-PR) working as an accounting assistant at a large manufacturer with a U.S. controllership. My day-to-day work covers account reconciliations, the month-end close, federal tax compliance filings and preparing evidence for internal control testing (SOX).',
-      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I hold a postgraduate specialization in Accounting, Forensic Accounting and Auditing, aiming to work in audit and internal controls.',
+      'I started in the public sector, at the City of Nova Santa Bárbara, where I went from intern to head of the Taxation Division. I hold a postgraduate specialization in Accounting, Forensic Accounting and Auditing, aiming to work in accounting, audit and internal controls.',
       'Alongside accounting, I build web and mobile applications. That technical background helps me understand how accounting data is produced and transformed, and lets me build tools that make reviews faster and easier to trace.',
     ],
     stats: {
@@ -271,6 +271,6 @@ export const en: Dict = {
     copiedAnnounce: 'Email address copied to the clipboard.',
     copyFailed: 'Could not copy. Please select the address manually.',
     location: 'Location',
-    locationValue: 'Cornélio Procópio, Paraná, Brazil',
+    locationValue: 'Cornélio Procópio, Paraná, Brazil · open to relocation',
   },
 }

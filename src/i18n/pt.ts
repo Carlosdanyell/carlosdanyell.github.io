@@ -42,9 +42,9 @@ export const pt = {
       rows: [
         ['Registro', 'CRC-PR 084091/O-8'],
         ['Atuação', 'Assistente de contabilidade'],
-        ['Objetivo', 'Auditoria e controles internos'],
+        ['Objetivo', 'Contabilidade, auditoria e controles internos'],
         ['Formação', 'Pós em Contabilidade, Perícia e Auditoria'],
-        ['Base', 'Cornélio Procópio – PR'],
+        ['Base', 'Cornélio Procópio – PR · disponível para mudança'],
       ],
     },
     scroll: 'Rolar para a seção Sobre',
@@ -53,7 +53,7 @@ export const pt = {
     title: 'Rigor contábil, com base técnica para construir as próprias ferramentas.',
     paragraphs: [
       'Sou contador registrado no CRC-PR e trabalho como assistente de contabilidade em uma indústria de grande porte com controladoria norte-americana. No dia a dia, cuido de conciliações contábeis, do fechamento mensal, das obrigações acessórias federais e da preparação de evidências para testes de controles internos (SOX).',
-      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Sou pós-graduado em Contabilidade, Perícia e Auditoria, com o objetivo de atuar em auditoria e controles internos.',
+      'Comecei no setor público, na Prefeitura de Nova Santa Bárbara, onde passei de estagiário a chefe da Divisão de Tributação. Sou pós-graduado em Contabilidade, Perícia e Auditoria, com o objetivo de atuar em contabilidade, auditoria e controles internos.',
       'Em paralelo, desenvolvo aplicações web e mobile. Essa base técnica me permite enxergar como os dados contábeis são gerados e transformados, e construir ferramentas que tornam conferências mais rápidas e rastreáveis.',
     ],
     stats: {
@@ -267,7 +267,7 @@ export const pt = {
     copiedAnnounce: 'E-mail copiado para a área de transferência.',
     copyFailed: 'Não foi possível copiar. Selecione o endereço manualmente.',
     location: 'Localização',
-    locationValue: 'Cornélio Procópio – PR',
+    locationValue: 'Cornélio Procópio – PR · disponível para mudança',
   },
 }
 
