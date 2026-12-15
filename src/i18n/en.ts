@@ -101,6 +101,7 @@ export const en: Dict = {
           { title: 'Head of the Taxation Division', bullets: [] },
           { title: 'Intern', bullets: [] },
         ],
+        bullets: ['IPTU, ISS and ITBI tax assessment, taxpayer registry and overdue tax debt'],
       },
       cw: {
         company: 'CW Distribuidora de Bebidas',
@@ -217,18 +218,12 @@ export const en: Dict = {
       },
       tools: {
         title: 'Tools',
-        items: ['TOTVS Protheus', 'Advanced Excel', 'Microsoft Office'],
-      },
-      dev: {
-        title: 'Development',
-        items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React Native', 'SQLite', 'Prisma'],
+        items: ['TOTVS Protheus', 'Advanced Excel', 'Microsoft Office', 'Programming knowledge'],
       },
       ai: {
         title: 'Artificial intelligence',
         items: [
-          'Prompt engineering',
-          'Spreadsheet and report automation',
-          'Development with Claude Code and Codex (OpenAI)',
+          'Accounting process automation with AI (Claude Code and Codex)',
           'Critical review of AI-generated output',
         ],
       },

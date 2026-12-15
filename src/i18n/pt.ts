@@ -102,6 +102,7 @@ export const pt = {
           { title: 'Chefe da Divisão de Tributação', bullets: [] },
           { title: 'Estagiário', bullets: [] },
         ],
+        bullets: ['Lançamento de IPTU, ISS e ITBI, cadastro de contribuintes e dívida ativa'],
       },
       cw: {
         company: 'CW Distribuidora de Bebidas',
@@ -217,18 +218,12 @@ export const pt = {
       },
       tools: {
         title: 'Ferramentas',
-        items: ['TOTVS Protheus', 'Excel avançado', 'Microsoft Office'],
-      },
-      dev: {
-        title: 'Desenvolvimento',
-        items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React Native', 'SQLite', 'Prisma'],
+        items: ['TOTVS Protheus', 'Excel avançado', 'Microsoft Office', 'Conhecimentos de programação'],
       },
       ai: {
         title: 'Inteligência artificial',
         items: [
-          'Engenharia de prompts',
-          'Automação de planilhas e relatórios',
-          'Desenvolvimento com Claude Code e Codex (OpenAI)',
+          'Automação de rotinas contábeis com IA (Claude Code e Codex)',
           'Revisão crítica de resultados gerados por IA',
         ],
       },

@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from 'react'
 import { Reveal } from '@/components/motion/Reveal'
-import { Code, Ledger, Spark, Tools } from '@/components/ui/icons'
+import { Ledger, Spark, Tools } from '@/components/ui/icons'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { useI18n } from '@/i18n/context'
 import { trackSpotlight } from '@/lib/spotlight'
@@ -11,7 +11,6 @@ export function Skills() {
   const groups: { key: keyof typeof t.skills.groups; icon: ReactNode }[] = [
     { key: 'accounting', icon: <Ledger size={22} /> },
     { key: 'tools', icon: <Tools size={22} /> },
-    { key: 'dev', icon: <Code size={22} /> },
     { key: 'ai', icon: <Spark size={22} /> },
   ]
   return (
@@ -31,7 +30,7 @@ export function Skills() {
                     </span>
                   </div>
                   <h3>{group.title}</h3>
-                  <ul className={key === 'dev' ? 'skill-list skill-list-columns' : 'skill-list'}>
+                  <ul className="skill-list">
                     {group.items.map((item, n) => (
                       <li key={item} className="stagger-item" style={{ '--i': n } as CSSProperties}>
                         {item}
