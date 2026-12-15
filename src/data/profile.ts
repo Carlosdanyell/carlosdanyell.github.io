@@ -11,8 +11,8 @@ export const profile = {
    * O `?v=` muda a cada versão nova dos PDFs, para o navegador não servir o arquivo antigo do cache.
    */
   resume: {
-    pt: { light: '/curriculo-carlos-danyell.pdf?v=2026-12-15b', dark: '/curriculo-carlos-danyell-escuro.pdf?v=2026-12-15' },
-    en: { light: '/resume-carlos-danyell.pdf?v=2026-12-15', dark: '/resume-carlos-danyell-dark.pdf?v=2026-12-15' },
+    pt: { light: '/curriculo-carlos-danyell.pdf?v=2026-12-15c', dark: '/curriculo-carlos-danyell-escuro.pdf?v=2026-12-15c' },
+    en: { light: '/resume-carlos-danyell.pdf?v=2026-12-15c', dark: '/resume-carlos-danyell-dark.pdf?v=2026-12-15c' },
   },
   /** Início na área contábil e pública (estágio na prefeitura). */
   careerStart: [2021, 10] as const,
